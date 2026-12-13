@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba</title>
+</head>
+<body>
+    <h1>Pagina de prueba</h1>
+
+    <section class="seccion-formulario">
+            <h2>Nueva Tarea</h2>
+            <form id="form-tarea" class="tarea-form">
+                <div class="form-campo">
+                    <label for="titulo">Título de la tarea</label>
+                    <input class="form-input" type="text" id="titulo" required maxlength="80">
+                </div>
+
+                <div class="form-campo">
+                    <label for="descripcion">Descripción</label>
+                    <textarea class="form-textarea" id="descripcion" rows="3"></textarea>
+                </div>
+
+                <div class="form-campo">
+                    <label for="prioridad">Prioridad</label>
+                    <select id="prioridad" class="form-select">
+                        <option value="baja">baja</option>
+                        <option value="media">media</option>
+                        <option value="alta">alta</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="form-boton">Crear tarea</button>
+            </form>
+
+            <p id="aviso"></p>
+            <ul id="lista-tareas" class="form-lista"></ul>
+        </section>
+
+
+
+    <script src="./js/prueba.js"></script>
+</body>
+</html>
