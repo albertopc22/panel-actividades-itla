@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Actividades</title>
+    <link rel="stylesheet" href=".//css/estilos.css">
+</head>
+<body>
+
+    <!-- Barra Enlaces-->
+    <header>
+        <h1 id="cabecera">Mi panel de actividades</h1>
+        <nav class="nav-enlaces">
+            <h2 class="nav-titulo" >Mi Panel</h2>
+            <nav class="enlaces">
+                <a href="#tareas">Tareas</a>
+                <span>.</span>
+                <a href="#nuevas">Nueva</a>
+            </nav>
+            
+        </nav>  
+    </header>
+
+    <main>
+        <section class="panel-actividades" id="tareas">
+            <h2>Tareas de hoy</h2>
+            <ul class="tarjetas-actividades">
+                <li class="tarjeta">Comprar cafe <span class="badge-prioridad">Alta</span></li>
+                <li class="tarjeta">Preparar el informe <span class="badge-prioridad">Media</span></li>
+                <li class="tarjeta">Leer <span class="badge-prioridad">Baja</span></li>
+            </ul>
+        </section>
+
+        <section class="mi-panel">
+            <h2>Mi panel de Actividades</h2>
+            <ul id="lista-tarea" class="actividades"></ul>
+        </section>
+
+        <section class="seccion-formulario">
+            <h2>Nueva Tarea</h2>
+            <form id="form-tarea" class="tarea-form">
+                <div class="form-campo">
+                    <label for="titulo">Título de la tarea</label>
+                    <input class="form-input" type="text" id="titulo" required maxlength="80">
+                </div>
+
+                <div class="form-campo">
+                    <label for="descripcion">Descripción</label>
+                    <textarea class="form-textarea" id="descripcion" rows="3"></textarea>
+                </div>
+
+                <div class="form-campo">
+                    <label for="prioridad">Prioridad</label>
+                    <select id="prioridad" class="form-select">
+                        <option value="baja">baja</option>
+                        <option value="media">media</option>
+                        <option value="alta">alta</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="form-boton">Crear tarea</button>
+            </form>
+
+            <p id="aviso"></p>
+            <ul id="lista-tareas" class="form-lista"></ul>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <p>Hecho en HTLM</p>
+    </footer>
+
+    
+    <script src="./js/app.js"></script>
+    <script src="./datos/actividades.json"></script>
+</body>
+
+
+</html>
